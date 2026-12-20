@@ -1,18 +1,18 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
-| LET | ST-Hosting | 常规帖 | 循环/永久 | 8G/50GNVMe | €49/年 | 待确认 | 0.67 |
-| LET | natvps.cc | 上新/回归 | — | — | $4.4/年 | 部分售罄 | 0.17 |
-| LET | yongsiklee | 常规促销 | 最高 47% off | — | $6/季 | 待确认 | 0.33 |
-| LET | CentrixNodes | 常规帖 | — | — | $7/年 | 待确认 | 0.17 |
-| LET | Trivox | 常规帖 | — | 1C | €24.99/年 | 待确认 | 0.33 |
+| LET | servury | 黑五 | 最高 30% off | — | $4.99/月 | 待确认 | 0.33 |
 | LET | Servitro | 节日促销 | — | — | $12/年 | 待确认 | 0.17 |
+| LET | ST-Hosting | 常规帖 | 循环/永久 | 8G/50GNVMe | €49/年 | 待确认 | 0.67 |
+| LET | yongsiklee | 常规促销 | 最高 47% off | — | $6/季 | 待确认 | 0.33 |
+| LET | Trivox | 常规帖 | — | 1C | €24.99/年 | 待确认 | 0.33 |
+| LET | NAT VPS | 常规帖 | — | — | $11/年 | 待确认 | 0.17 |
+| LET | PureVoltage | 黑五 | double bandwidth | — | $75/年 | 待确认 | 0.33 |
+| LET | natvps.cc | 上新/回归 | — | — | $4.4/年 | 部分售罄 | 0.17 |
+| LET | CentrixNodes | 常规帖 | — | — | $7/年 | 待确认 | 0.17 |
 | LET | D4Networks | 黑五 | — | 1C/2G/40GNVMe | — | 待确认 | 0.50 |
 | LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认 | 0.67 |
-| LET | servury | 黑五 | 最高 30% off | — | $4.99/月 | 待确认 | 0.33 |
-| LET | PureVoltage | 黑五 | double bandwidth | — | $75/年 | 待确认 | 0.33 |
 | LET | NolimitHost | 黑五 | — | 1C | €12.99/年 | 部分售罄 | 0.33 |
 | LET | Christmas Offers | 节日促销 | — | 2C/2G/2048G | — | 待确认 | 0.50 |
-| LET | NAT VPS | 常规帖 | — | — | $11/年 | 待确认 | 0.17 |
 | LET | HOST-C Burst Hour today 10:47 UTC | 常规帖 | 码 PAYS | — | €7.41/月 | 待确认 | 0.33 |
 | LET | Black Friday 2026 | 黑五 | 循环/永久 · 最高 50% off | — | €12.5/年 | 售罄 | 0.33 |
 | LET | SmokyHosts | 周年庆 | — | — | $11.11/年 | 待确认 | 0.17 |
@@ -66,18 +66,18 @@
 | LEB | hostcry.com | 上新/回归 | 循环/永久 · 最高 20% off · 码 LOWENDBOX | 3C/128G/5120GSSD / Xeon E5-2690 | $7.99/月 | 待确认 | 1.00 |
 | LEB | CloudServer’s Dollar-a-Month VPS | 黑五 | — | 2C/256G/3932GSSD | $11.99/年 | 售罄 | 0.67 |
 | LET | dustinc | 黑五 | — | — | — | 待确认 | 0.00 |
-| LET | serverpoint | 常规帖 | — | — | — | 待确认(较旧) | 0.00 |
-| LET | DediRock | 黑五 | — | — | — | 疑似售罄 | 0.00 |
-| LET | LukeRhino | 常规促销 | — | — | — | 在售 | 0.00 |
-| LET | fiberstate | 黑五 | double bandwidth | — | — | 待确认 | 0.17 |
 | LET | NameBig | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | SIZZLING HOT: SMARTHOST | 常规促销 | — | — | — | 待确认 | 0.00 |
+| LET | fiberstate | 黑五 | double bandwidth | — | — | 待确认 | 0.17 |
+| LET | Godlike.host | 常规帖 | 最高 50% off · 码 LEB50 | Ryzen 9 9950X3D | — | 待确认 | 0.33 |
+| LET | DediRock | 黑五 | — | — | — | 疑似售罄 | 0.00 |
+| LET | serverpoint | 常规帖 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | LukeRhino | 常规促销 | — | — | — | 在售 | 0.00 |
 | LET | OWN.TN | 节日促销 | 最高 58% off | — | — | 待确认 | 0.17 |
 | LET | Spaceyard by CloudBlast | 上新/回归 | 码 READ | — | — | 待确认 | 0.17 |
 | LET | NiceNIC | 周年庆 | — | — | — | 待确认 | 0.00 |
 | LET | DartNode Black Friday 2026 | 黑五 | — | — | — | 待确认 | 0.00 |
-| LET | SIZZLING HOT: SMARTHOST | 常规促销 | — | — | — | 待确认 | 0.00 |
 | LET | NameCrane | 黑五 | 循环/永久 | — | — | 疑似售罄 | 0.17 |
-| LET | Godlike.host | 常规帖 | 最高 50% off · 码 LEB50 | Ryzen 9 9950X3D | — | 待确认 | 0.33 |
 | LET | Zenlayer | 节日促销 | — | — | — | 待确认 | 0.00 |
 | LET | Paradise Hosting | 节日促销 | 最高 25% off | — | — | 待确认 | 0.17 |
 | LET | HOSTODO BLACK FRIDAY | 黑五 | — | — | — | 待确认 | 0.00 |
