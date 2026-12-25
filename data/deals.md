@@ -1,18 +1,20 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
-| LET | servury | 黑五 | 最高 30% off | — | $4.99/月 | 待确认(较旧) | 0.33 |
-| LET | Epiture | 节日促销 | — | — | $20/年 | 待确认 | 0.17 |
+| LET | MAM-JAHN | 常规帖 | 码 LET10 | — | €32/年 | 售罄 | 0.33 |
+| LET | Infrawire | 常规帖 | 循环/永久 · 最高 20% off · 码 LOWENDTALK | — | $8.55/月 | 待确认 | 0.33 |
 | LET | Servitro | 节日促销 | — | — | $12/年 | 待确认 | 0.17 |
+| LET | Epiture | 节日促销 | — | — | $20/年 | 待确认 | 0.17 |
+| LET | NaranjaTech Black Friday 2026 | 黑五 | — | — | €12/年 | 待确认 | 0.17 |
 | LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认 | 0.67 |
-| LET | NaranjaTech Black Friday 2026 | 黑五 | — | — | €12/年 | 售罄 | 0.17 |
+| LET | HOST-C Burst Hour today 10:47 UTC | 常规帖 | 码 PAYS | — | €7.41/月 | 待确认 | 0.33 |
+| LET | servury | 黑五 | 最高 30% off | — | $4.99/月 | 待确认(较旧) | 0.33 |
+| LET | Trivox | 常规帖 | — | 1C | €24.99/年 | 待确认 | 0.33 |
+| LET | PureVoltage | 黑五 | double bandwidth | — | $75/年 | 待确认 | 0.33 |
 | LET | yongsiklee | 常规促销 | 最高 47% off | — | $6/季 | 待确认 | 0.33 |
 | LET | ST-Hosting | 常规帖 | 循环/永久 | 8G/50GNVMe | €49/年 | 待确认 | 0.67 |
-| LET | PureVoltage | 黑五 | double bandwidth | — | $75/年 | 待确认 | 0.33 |
 | LET | SmokyHosts | 周年庆 | — | — | $11.11/年 | 待确认 | 0.17 |
-| LET | MAM-JAHN | 常规帖 | 码 LET10 | — | €32/年 | 售罄 | 0.33 |
 | LET | Christmas Offers | 节日促销 | — | 2C/2G/2048G | — | 待确认 | 0.50 |
 | LET | D4Networks | 黑五 | — | 1C/2G/40GNVMe | — | 待确认 | 0.50 |
-| LET | Trivox | 常规帖 | — | 1C | €24.99/年 | 待确认 | 0.33 |
 | LET | HostNoc | 常规促销 | 循环/永久 · 最高 10% off · 码 LET10 | — | $44.99/月 | 待确认 | 0.33 |
 | LET | SystemFreaks S3 Object Storage | 常规促销 | — | — | $7.2/年 | 售罄 | 0.17 |
 | LET | vpsnerds.com | 节日促销 | — | — | $18/年 | 待确认 | 0.17 |
@@ -28,7 +30,6 @@
 | LET | Alexhost.com | 节日促销 | 最高 10% off · 码 WORKS | 2C/4G/40GNVMe | — | 待确认 | 0.67 |
 | LET | Host Mayo | 常规帖 | 循环/永久 · 最高 20% off · 码 LIFETIME | — | $4/月 | 待确认 | 0.33 |
 | LET | ❄️ BGP Network (AS214329) | 常规促销 | 循环/永久 · 最高 20% off | — | $7.99/月 | 待确认 | 0.33 |
-| LET | HOST-C Burst Hour today 10:47 UTC | 常规帖 | 码 PAYS | — | €7.41/月 | 待确认 | 0.33 |
 | LET | natvps.cc | 上新/回归 | — | — | $4.4/年 | 部分售罄 | 0.17 |
 | LET | LiveTerminal.ai | 节日促销 | 12 months free | 2C | — | 待确认 | 0.33 |
 | LET | VDS Germany | 常规帖 | — | 2C/120GNVMe | — | 待确认 | 0.33 |
@@ -61,23 +62,23 @@
 | LEB | ServerHost’s OpenClaw VPS Lineup in Now  | 上新/回归 | — | 16G | $49.99/年 | 待确认 | 0.33 |
 | LEB | DediRock | 黑五 | — | 1C/2G/30GSSD | $12.88/年 | 待确认 | 0.67 |
 | LEB | Great | 常规帖 | — | 512G/500G | $20/年 | 待确认 | 0.50 |
-| LET | SmokyHosts | 节日促销 | double ram | — | — | 待确认 | 0.17 |
-| LET | NameBig | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
-| LET | dustinc | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | naranjatech | 节日促销 | — | — | — | 待确认 | 0.00 |
+| LET | dustinc | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | NameBig | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | SmokyHosts | 节日促销 | double ram | — | — | 待确认 | 0.17 |
+| LET | superlow | 节日促销 | 最高 20% off | — | — | 待确认 | 0.17 |
+| LET | fiberstate | 黑五 | double bandwidth | — | — | 待确认 | 0.17 |
+| LET | vpslayer.net | 补货 | — | — | — | 在售 | 0.00 |
+| LET | SIZZLING HOT: SMARTHOST | 常规促销 | — | — | — | 待确认 | 0.00 |
 | LET | Zenlayer | 节日促销 | — | — | — | 待确认 | 0.00 |
 | LET | Spaceyard by CloudBlast | 上新/回归 | 码 READ | — | — | 待确认 | 0.17 |
 | LET | DediRock | 黑五 | — | — | — | 待确认 | 0.00 |
-| LET | fiberstate | 黑五 | double bandwidth | — | — | 待确认 | 0.17 |
-| LET | vpslayer.net | 补货 | — | — | — | 在售 | 0.00 |
 | LET | serverpoint | 常规帖 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | jfreak53 | 常规帖 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | NameBig | 黑五 | 循环/永久 · 码 BF2026 | — | — | 待确认 | 0.17 |
-| LET | superlow | 节日促销 | 最高 20% off | — | — | 待确认 | 0.17 |
 | LET | DartNode Black Friday 2026 | 黑五 | — | — | — | 待确认 | 0.00 |
 | LET | Godlike.host | 常规帖 | 最高 50% off · 码 LEB50 | — | — | 待确认 | 0.17 |
 | LET | AVSISP | 节日促销 | — | — | — | 待确认 | 0.00 |
-| LET | SIZZLING HOT: SMARTHOST | 常规促销 | — | — | — | 待确认 | 0.00 |
 | LET | DeluxHost.net | 补货 | — | — | — | 在售 | 0.00 |
 | LET | berohost | 周年庆 | — | — | — | 在售 | 0.00 |
 | LET | gatewaysentryllc | 常规帖 | — | — | — | 待确认 | 0.00 |
@@ -92,5 +93,4 @@
 | LET | OrangeVPS | 常规促销 | 最高 24% off · 2 months free | — | — | 待确认 | 0.17 |
 | LET | Ava.hosting | 节日促销 | 循环/永久 · 最高 10% off · 码 AVAXMAS | — | — | 待确认 | 0.17 |
 | LET | VM6 | 常规促销 | — | EPYC 7642 | — | 待确认 | 0.17 |
-| LET | PawnHoster | 节日促销 | 最高 50% off | — | — | 待确认 | 0.17 |
 | LEB | Hostodo has a VPS in Tampa, Las Vegas, a | 常规帖 | — | — | — | 待确认 | 0.00 |
